@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Discord QR Code Generator Bot
 
 A Discord bot that generates QR codes from text messages using the QuickChart API. The bot allows users to create customizable QR codes with adjustable size and color options.
@@ -123,3 +124,6 @@ nodemon src/index.js
 
 - Thanks to [QuickChart](https://quickchart.io/) for providing the QR code generation API
 - Built with [Discord.js](https://discord.js.org/)
+=======
+# Discord-Bot-QR
+>>>>>>> 2b660db6093ef733ca4963651967c0a3ccfc056e
